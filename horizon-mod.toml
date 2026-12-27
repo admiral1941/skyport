@@ -1,0 +1,14 @@
+id = "skyport"
+name = "skyport"
+version = "0.1.0"
+description = ""
+authors = []
+# A wasm mod: Rust in src/, built to mod.wasm by `cargo horizon-mod build --wasm` against the SDK build Cargo.toml pins, beside data/ and assets/.
+api = "0.2"
+side = "both"
+# registries: "May add blocks, items, mob effects and entity types to your worlds".
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "af07f071217dbcaab46ad040222c42fc2eefecc82fa1f030ce694607eb29e7f217643fb8ef1a4ad6f03241e5cf208c50eaaa433bfc9ed762cf25f3e1fe9b6f9b"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
